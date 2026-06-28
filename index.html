@@ -1,0 +1,1158 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0">
+    <title>SafeReport | Enterprise Cyberbullying Incident Management System</title>
+    <meta name="description" content="Secure enterprise portal for cyberbullying incident reporting and management. Accessible to all ages with real-time notifications.">
+    <meta name="keywords" content="cyberbullying, report, safety, enterprise, secure, confidential">
+    <meta name="author" content="SafeReport Enterprise Systems">
+    <meta name="robots" content="index, follow">
+    <meta name="theme-color" content="#4A6741">
+    <meta name="color-scheme" content="light dark">
+    
+    <!-- Open Graph Meta Tags -->
+    <meta property="og:title" content="SafeReport - Cyberbullying Incident Management">
+    <meta property="og:description" content="Secure enterprise portal for reporting cyberbullying incidents">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://safereport.example.com">
+    <meta property="og:image" content="https://safereport.example.com/og-image.png">
+    
+    <!-- Twitter Card Meta Tags -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="SafeReport - Cyberbullying Incident Management">
+    <meta name="twitter:description" content="Secure enterprise portal for reporting cyberbullying incidents">
+    <meta name="twitter:image" content="https://safereport.example.com/twitter-image.png">
+    
+    <!-- Canonical URL -->
+    <link rel="canonical" href="https://safereport.example.com">
+    
+    <!-- Favicon -->
+    <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png">
+    <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png">
+    <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
+    <link rel="manifest" href="/site.webmanifest">
+    
+    <!-- Stylesheet -->
+    <link rel="stylesheet" href="style.css">
+    
+    <!-- Preconnect for performance -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+</head>
+<body>
+    <!-- Accessibility Skip Links -->
+    <div class="skip-links">
+        <a href="#main-content" class="skip-link">Skip to main content</a>
+        <a href="#report-form" class="skip-link">Skip to report form</a>
+        <a href="#emergency-resources" class="skip-link">Skip to emergency resources</a>
+        <a href="#footer" class="skip-link">Skip to footer</a>
+    </div>
+
+    <!-- Floating Particles Background -->
+<div class="particles-container" aria-hidden="true">
+    <div class="particle"></div>
+    <div class="particle"></div>
+    <div class="particle"></div>
+    <div class="particle"></div>
+    <div class="particle"></div>
+    <div class="particle"></div>
+    <div class="particle"></div>
+    <div class="particle"></div>
+    <div class="particle"></div>
+</div>
+
+<!-- Scroll Progress Indicator -->
+<div class="scroll-indicator" id="scroll-indicator" aria-hidden="true"></div>
+
+<!-- Enhanced Animations CSS -->
+<link rel="stylesheet" href="animations.css">
+
+    <!-- Cookie Consent Banner -->
+    <div id="cookie-banner" class="cookie-banner hidden" role="dialog" aria-labelledby="cookie-title" aria-describedby="cookie-description">
+        <div class="container cookie-content">
+            <div class="cookie-text">
+                <h3 id="cookie-title">🍪 Cookie Preferences</h3>
+                <p id="cookie-description">We use cookies to enhance your experience and analyze site traffic. Your privacy is important to us.</p>
+            </div>
+            <div class="cookie-actions">
+                <button id="cookie-accept" class="btn-secondary">Accept All</button>
+                <button id="cookie-decline" class="btn-tertiary">Decline</button>
+                <button id="cookie-settings" class="btn-link">Settings</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Accessibility Toolbar -->
+    <div class="accessibility-toolbar" role="toolbar" aria-label="Accessibility Options">
+        <button id="toggle-theme" class="toolbar-btn" aria-label="Toggle dark mode" title="Toggle dark mode">
+            <span class="icon-sun" aria-hidden="true">☀️</span>
+            <span class="icon-moon hidden" aria-hidden="true">🌙</span>
+        </button>
+        <button id="increase-font" class="toolbar-btn" aria-label="Increase font size" title="Increase font size">
+            <span aria-hidden="true">A+</span>
+        </button>
+        <button id="decrease-font" class="toolbar-btn" aria-label="Decrease font size" title="Decrease font size">
+            <span aria-hidden="true">A-</span>
+        </button>
+        <button id="high-contrast" class="toolbar-btn" aria-label="Toggle high contrast" title="Toggle high contrast">
+            <span aria-hidden="true">◐</span>
+        </button>
+        <button id="read-aloud" class="toolbar-btn" aria-label="Read page aloud" title="Read page aloud">
+            <span aria-hidden="true">🔊</span>
+        </button>
+    </div>
+
+    <!-- Enterprise Top Bar -->
+    <div class="enterprise-banner">
+        <div class="container banner-flex">
+            <span class="banner-text">
+                <span aria-hidden="true">🔒</span> 
+                <span>Secure Official Portal - AES-256 Encrypted</span>
+            </span>
+            <div class="banner-actions">
+                <span class="status-indicator" id="connection-status" aria-live="polite">
+                    <span class="status-dot online"></span>
+                    <span class="status-text">Online</span>
+                </span>
+                <button id="admin-trigger" class="admin-link" aria-label="Administrator Login Portal">
+                    <span aria-hidden="true">👤</span>
+                    <span>Admin Access</span>
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Main Header -->
+    <header class="site-header" role="banner">
+        <div class="container header-content">
+            <div class="logo-group">
+                <div class="logo-mark" aria-hidden="true">
+                    <svg width="48" height="48" viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <rect width="48" height="48" rx="12" fill="currentColor"/>
+                        <path d="M24 12L16 16V24C16 29.5228 20.4772 34 26 34H32V16L24 12Z" fill="white" opacity="0.9"/>
+                    </svg>
+                </div>
+                <div class="logo-text">
+                    <h1 class="logo">SafeReport</h1>
+                    <p class="logo-subtitle">Enterprise Edition v2.1</p>
+                </div>
+            </div>
+            <p class="tagline">Enterprise Cyberbullying Incident Management System</p>
+            <div class="header-badges">
+                <span class="badge badge-success">
+                    <span class="badge-icon" aria-hidden="true">✓</span>
+                    <span>SOC 2 Compliant</span>
+                </span>
+                <span class="badge badge-info">
+                    <span class="badge-icon" aria-hidden="true">🔐</span>
+                    <span>GDPR Ready</span>
+                </span>
+            </div>
+        </div>
+    </header>
+
+    <!-- Statistics Bar -->
+    <section class="stats-bar" aria-label="Platform Statistics">
+        <div class="container">
+            <div class="stats-grid">
+                <div class="stat-item">
+                    <div class="stat-number" data-target="15847">0</div>
+                    <div class="stat-label">Reports Processed</div>
+                </div>
+                <div class="stat-item">
+                    <div class="stat-number" data-target="98">0</div>
+                    <div class="stat-label">Resolution Rate %</div>
+                </div>
+                <div class="stat-item">
+                    <div class="stat-number" data-target="24">0</div>
+                    <div class="stat-label">Hour Response</div>
+                </div>
+                <div class="stat-item">
+                    <div class="stat-number" data-target="4892">0</div>
+                    <div class="stat-label">Active Users</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Main Content -->
+    <main class="container" id="main-content" role="main">
+        <!-- Welcome Section -->
+        <section class="welcome-section" aria-labelledby="welcome-heading">
+            <h2 id="welcome-heading" class="visually-hidden">Welcome to SafeReport</h2>
+            <div class="welcome-card glass-card">
+                <div class="welcome-content">
+                    <h3>You're Taking the Right Step</h3>
+                    <p>Reporting cyberbullying is courageous. Your report will be handled by trained safety officers with complete confidentiality.</p>
+                    <div class="welcome-features">
+                        <div class="feature">
+                            <span class="feature-icon" aria-hidden="true">🔒</span>
+                            <span>End-to-End Encrypted</span>
+                        </div>
+                        <div class="feature">
+                            <span class="feature-icon" aria-hidden="true">⚡</span>
+                            <span>24-Hour Response</span>
+                        </div>
+                        <div class="feature">
+                            <span class="feature-icon" aria-hidden="true">👥</span>
+                            <span>Expert Review Team</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Progress Indicator -->
+        <div class="form-progress" role="progressbar" aria-valuenow="0" aria-valuemin="0" aria-valuemax="100">
+            <div class="progress-bar">
+                <div class="progress-fill" id="progress-fill"></div>
+            </div>
+            <div class="progress-steps">
+                <div class="step active" data-step="1">
+                    <div class="step-number">1</div>
+                    <div class="step-label">Incident Details</div>
+                </div>
+                <div class="step" data-step="2">
+                    <div class="step-number">2</div>
+                    <div class="step-label">Evidence</div>
+                </div>
+                <div class="step" data-step="3">
+                    <div class="step-number">3</div>
+                    <div class="step-label">Contact Info</div>
+                </div>
+                <div class="step" data-step="4">
+                    <div class="step-number">4</div>
+                    <div class="step-label">Review & Submit</div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Report Form Card -->
+        <section class="report-card glass-card" aria-labelledby="form-heading">
+            <div class="card-header">
+                <div class="header-badges-row">
+                    <div class="header-badge">
+                        <span class="badge-dot"></span>
+                        CONFIDENTIAL
+                    </div>
+                    <div class="header-badge badge-encrypted">
+                        <span aria-hidden="true">🔐</span>
+                        ENCRYPTED
+                    </div>
+                </div>
+                <h2 id="form-heading">File an Incident Report</h2>
+                <p class="form-intro">All submissions are AES-256 encrypted and reviewed by certified safety officers within 24 hours. Your information is protected under our privacy policy.</p>
+            </div>
+
+            <!-- Status Message Container -->
+            <div id="status-message" class="status-message hidden" role="alert" aria-live="assertive" aria-atomic="true"></div>
+
+            <!-- Auto-save Indicator -->
+            <div id="autosave-indicator" class="autosave-indicator hidden" aria-live="polite">
+                <span class="autosave-icon" aria-hidden="true">💾</span>
+                <span class="autosave-text">Draft saved</span>
+            </div>
+
+            <!-- Main Report Form -->
+            <form id="report-form" novalidate autocomplete="off" aria-label="Cyberbullying Incident Report Form">
+                <!-- Step 1: Incident Details -->
+                <fieldset class="form-step active" data-step="1">
+                    <legend class="step-legend">Step 1: Incident Details</legend>
+                    
+                    <div class="form-group">
+                        <label for="type">
+                            Incident Classification 
+                            <span class="required" aria-label="required">*</span>
+                            <span class="tooltip-trigger" tabindex="0" aria-label="More information about incident types">
+                                <span aria-hidden="true">ℹ️</span>
+                                <span class="tooltip">Choose the category that best describes the primary nature of the incident</span>
+                            </span>
+                        </label>
+                        <div class="select-wrapper">
+                            <select id="type" name="type" required aria-describedby="type-error type-help" aria-invalid="false">
+                                <option value="" disabled selected>Select classification...</option>
+                                <optgroup label="Direct Harassment">
+                                    <option value="Harassment">Harassment / Repeated Messaging</option>
+                                    <option value="Threats">Threats of Violence</option>
+                                    <option value="Stalking">Cyberstalking</option>
+                                </optgroup>
+                                <optgroup label="Identity-Based">
+                                    <option value="Impersonation">Impersonation / Fake Profile</option>
+                                    <option value="HateSpeech">Hate Speech / Discrimination</option>
+                                    <option value="Discrimination">Discrimination Based on Identity</option>
+                                </optgroup>
+                                <optgroup label="Social Manipulation">
+                                    <option value="Exclusion">Social Exclusion / Ganging Up</option>
+                                    <option value="Rumors">Spreading Rumors</option>
+                                    <option value="Outing">Doxxing / Private Info Leak</option>
+                                </optgroup>
+                                <optgroup label="Other">
+                                    <option value="Sexual">Sexual Harassment / Sexting</option>
+                                    <option value="Financial">Financial Scams / Extortion</option>
+                                    <option value="Other">Unclassified / Other</option>
+                                </optgroup>
+                            </select>
+                            <span class="select-arrow" aria-hidden="true"></span>
+                        </div>
+                        <span id="type-help" class="help-text">Select the most appropriate category for your incident</span>
+                        <span class="error-text" id="type-error" role="alert"></span>
+                    </div>
+
+                    <div class="form-row two-col">
+                        <div class="form-group flex-1">
+                            <label for="platform">
+                                Platform / Service 
+                                <span class="required" aria-label="required">*</span>
+                            </label>
+                            <input 
+                                type="text" 
+                                id="platform" 
+                                name="platform" 
+                                placeholder="e.g., Instagram, Discord, TikTok" 
+                                required 
+                                aria-describedby="platform-error platform-help"
+                                aria-invalid="false"
+                                inputmode="text" 
+                                autocapitalize="words"
+                                autocomplete="off"
+                                list="platform-suggestions"
+                            >
+                            <datalist id="platform-suggestions">
+                                <option value="Instagram">
+                                <option value="Facebook">
+                                <option value="Twitter / X">
+                                <option value="TikTok">
+                                <option value="Discord">
+                                <option value="Snapchat">
+                                <option value="WhatsApp">
+                                <option value="Telegram">
+                                <option value="YouTube">
+                                <option value="Twitch">
+                                <option value="Reddit">
+                                <option value="Roblox">
+                                <option value="Minecraft">
+                                <option value="Fortnite">
+                                <option value="Other">
+                            </datalist>
+                            <span id="platform-help" class="help-text">Where did the incident occur?</span>
+                            <span class="error-text" id="platform-error" role="alert"></span>
+                        </div>
+
+                        <div class="form-group flex-1">
+                            <label for="incident-date">
+                                Date of Incident
+                                <span class="optional">(Optional)</span>
+                            </label>
+                            <input 
+                                type="date" 
+                                id="incident-date" 
+                                name="incident_date" 
+                                aria-describedby="date-help"
+                                max=""
+                            >
+                            <span id="date-help" class="help-text">When did this occur?</span>
+                        </div>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="severity">
+                            Severity Level
+                            <span class="optional">(Optional)</span>
+                        </label>
+                        <div class="severity-selector" role="radiogroup" aria-labelledby="severity-label">
+                            <label class="severity-option">
+                                <input type="radio" name="severity" value="low" aria-describedby="severity-help">
+                                <span class="severity-badge severity-low">Low</span>
+                                <span class="severity-desc">Minor inconvenience</span>
+                            </label>
+                            <label class="severity-option">
+                                <input type="radio" name="severity" value="medium" checked aria-describedby="severity-help">
+                                <span class="severity-badge severity-medium">Medium</span>
+                                <span class="severity-desc">Moderate impact</span>
+                            </label>
+                            <label class="severity-option">
+                                <input type="radio" name="severity" value="high" aria-describedby="severity-help">
+                                <span class="severity-badge severity-high">High</span>
+                                <span class="severity-desc">Significant distress</span>
+                            </label>
+                            <label class="severity-option">
+                                <input type="radio" name="severity" value="critical" aria-describedby="severity-help">
+                                <span class="severity-badge severity-critical">Critical</span>
+                                <span class="severity-desc">Immediate danger</span>
+                            </label>
+                        </div>
+                        <span id="severity-help" class="help-text">How severely has this affected you or the victim?</span>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="details">
+                            Detailed Narrative 
+                            <span class="required" aria-label="required">*</span>
+                        </label>
+                        <textarea 
+                            id="details" 
+                            name="details" 
+                            rows="6" 
+                            placeholder="Provide a chronological account of what happened. Include: who was involved, what was said or done, when it occurred, and any witnesses..." 
+                            required 
+                            aria-describedby="details-error details-hint"
+                            aria-invalid="false"
+                            maxlength="5000"
+                            spellcheck="true"
+                        ></textarea>
+                        <div class="field-meta">
+                            <span id="details-hint" class="hint-text">
+                                <span aria-hidden="true">📝</span>
+                                Minimum 10 characters. Be as specific as possible for effective review.
+                            </span>
+                            <span class="char-count" aria-live="polite">
+                                <span id="details-count">0</span>
+                                <span class="char-separator">/</span>
+                                <span>5000</span>
+                                <span class="char-label">characters</span>
+                            </span>
+                        </div>
+                        <span class="error-text" id="details-error" role="alert"></span>
+                    </div>
+
+                    <div class="form-navigation">
+                        <button type="button" class="btn-secondary" id="save-draft" aria-label="Save draft and continue later">
+                            <span aria-hidden="true">💾</span>
+                            Save Draft
+                        </button>
+                        <button type="button" class="btn-primary btn-next" data-next="2" aria-label="Continue to evidence section">
+                            Continue
+                            <span aria-hidden="true">→</span>
+                        </button>
+                    </div>
+                </fieldset>
+
+                <!-- Step 2: Evidence -->
+                <fieldset class="form-step" data-step="2">
+                    <legend class="step-legend">Step 2: Supporting Evidence</legend>
+
+                    <div class="form-group">
+                        <label for="evidence">
+                            Evidence Description
+                            <span class="optional">(Optional)</span>
+                        </label>
+                        <textarea 
+                            id="evidence" 
+                            name="evidence_description" 
+                            rows="4" 
+                            placeholder="Describe available screenshots, message logs, URLs, or other documentation..."
+                            maxlength="2000"
+                            aria-describedby="evidence-help"
+                        ></textarea>
+                        <div class="field-meta">
+                            <span id="evidence-help" class="hint-text">
+                                <span aria-hidden="true">⚠️</span>
+                                Never share passwords, financial information, or sensitive personal data
+                            </span>
+                            <span class="char-count" aria-live="polite">
+                                <span id="evidence-count">0</span>
+                                <span>/</span>
+                                <span>2000</span>
+                            </span>
+                        </div>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="urls">
+                            Relevant URLs / Links
+                            <span class="optional">(Optional)</span>
+                        </label>
+                        <textarea 
+                            id="urls" 
+                            name="urls" 
+                            rows="3" 
+                            placeholder="Paste links to profiles, messages, or posts (one per line)..."
+                            aria-describedby="urls-help"
+                        ></textarea>
+                        <span id="urls-help" class="help-text">Include any links that support your report</span>
+                    </div>
+
+                    <div class="form-group">
+                        <label class="file-upload-label" for="file-upload">
+                            <span class="upload-icon" aria-hidden="true">📎</span>
+                            <span>Attach Screenshots</span>
+                            <span class="optional">(Optional)</span>
+                        </label>
+                        <input 
+                            type="file" 
+                            id="file-upload" 
+                            name="screenshots" 
+                            accept="image/*" 
+                            multiple
+                            aria-describedby="file-help"
+                            class="file-input"
+                        >
+                        <div id="file-preview" class="file-preview" aria-live="polite"></div>
+                        <span id="file-help" class="help-text">
+                            <span aria-hidden="true">ℹ️</span>
+                            Maximum 5 images, 10MB total. Supported: JPG, PNG, GIF
+                        </span>
+                    </div>
+
+                    <div class="form-group">
+                        <label>
+                            <input type="checkbox" name="has_witnesses" id="has-witnesses" aria-describedby="witness-help">
+                            <span>There were witnesses to this incident</span>
+                        </label>
+                        <span id="witness-help" class="help-text">Check if others saw or experienced this</span>
+                    </div>
+
+                    <div class="form-navigation">
+                        <button type="button" class="btn-secondary btn-prev" data-prev="1" aria-label="Go back to incident details">
+                            <span aria-hidden="true">←</span>
+                            Back
+                        </button>
+                        <button type="button" class="btn-primary btn-next" data-next="3" aria-label="Continue to contact information">
+                            Continue
+                            <span aria-hidden="true">→</span>
+                        </button>
+                    </div>
+                </fieldset>
+
+                <!-- Step 3: Contact Information -->
+                <fieldset class="form-step" data-step="3">
+                    <legend class="step-legend">Step 3: Contact Information</legend>
+
+                    <div class="info-box info-privacy" role="note">
+                        <span class="info-icon" aria-hidden="true">🔒</span>
+                        <div class="info-content">
+                            <strong>Your Privacy Matters</strong>
+                            <p>Contact information is optional and only used for case updates. We never share your details with third parties.</p>
+                        </div>
+                    </div>
+
+                    <div class="form-row two-col">
+                        <div class="form-group">
+                            <label for="victim-name">
+                                Victim's Name
+                                <span class="optional">(Optional)</span>
+                            </label>
+                            <input 
+                                type="text" 
+                                id="victim-name" 
+                                name="victim_name" 
+                                placeholder="Leave blank if reporting for yourself"
+                                autocomplete="name"
+                                aria-describedby="victim-help"
+                            >
+                            <span id="victim-help" class="help-text">Who was targeted?</span>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="victim-age">
+                                Victim's Age Group
+                                <span class="optional">(Optional)</span>
+                            </label>
+                            <select id="victim-age" name="victim_age" aria-describedby="age-help">
+                                <option value="">Select age group...</option>
+                                <option value="under-13">Under 13</option>
+                                <option value="13-17">13-17</option>
+                                <option value="18-24">18-24</option>
+                                <option value="25-34">25-34</option>
+                                <option value="35+">35 or older</option>
+                                <option value="unknown">Prefer not to say</option>
+                            </select>
+                            <span id="age-help" class="help-text">Helps us provide age-appropriate support</span>
+                        </div>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="reporter-email">
+                            Your Email Address
+                            <span class="optional">(Optional)</span>
+                        </label>
+                        <input 
+                            type="email" 
+                            id="reporter-email" 
+                            name="reporter_email" 
+                            placeholder="your.email@example.com" 
+                            aria-describedby="email-error email-help"
+                            aria-invalid="false"
+                            inputmode="email" 
+                            autocomplete="email"
+                        >
+                        <span id="email-help" class="help-text">
+                            <span aria-hidden="true">📧</span>
+                            For case updates only. We respect your privacy.
+                        </span>
+                        <span class="error-text" id="email-error" role="alert"></span>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="reporter-phone">
+                            Phone Number
+                            <span class="optional">(Optional)</span>
+                        </label>
+                        <input 
+                            type="tel" 
+                            id="reporter-phone" 
+                            name="reporter_phone" 
+                            placeholder="+1 (555) 123-4567"
+                            aria-describedby="phone-help"
+                            inputmode="tel"
+                            autocomplete="tel"
+                        >
+                        <span id="phone-help" class="help-text">For urgent follow-up only</span>
+                    </div>
+
+                    <div class="form-group">
+                        <label>
+                            <input type="checkbox" name="contact_preference" value="email" id="pref-email">
+                            <span>Prefer email contact</span>
+                        </label>
+                        <label>
+                            <input type="checkbox" name="contact_preference" value="phone" id="pref-phone">
+                            <span>Prefer phone contact</span>
+                        </label>
+                        <label>
+                            <input type="checkbox" name="anonymous" id="anonymous" aria-describedby="anon-help">
+                            <span>Submit completely anonymously</span>
+                        </label>
+                        <span id="anon-help" class="help-text">No follow-up possible if selected</span>
+                    </div>
+
+                    <div class="form-navigation">
+                        <button type="button" class="btn-secondary btn-prev" data-prev="2" aria-label="Go back to evidence section">
+                            <span aria-hidden="true">←</span>
+                            Back
+                        </button>
+                        <button type="button" class="btn-primary btn-next" data-next="4" aria-label="Review your report">
+                            Review Report
+                            <span aria-hidden="true">→</span>
+                        </button>
+                    </div>
+                </fieldset>
+
+                <!-- Step 4: Review & Submit -->
+                <fieldset class="form-step" data-step="4">
+                    <legend class="step-legend">Step 4: Review & Submit</legend>
+
+                    <div class="review-section">
+                        <h3 class="review-heading">Review Your Report</h3>
+                        <p class="review-intro">Please review the information below before submitting. You can go back to edit any section.</p>
+
+                        <div class="review-card">
+                            <div class="review-item">
+                                <div class="review-label">Incident Type</div>
+                                <div class="review-value" id="review-type">-</div>
+                            </div>
+                            <div class="review-item">
+                                <div class="review-label">Platform</div>
+                                <div class="review-value" id="review-platform">-</div>
+                            </div>
+                            <div class="review-item">
+                                <div class="review-label">Date</div>
+                                <div class="review-value" id="review-date">-</div>
+                            </div>
+                            <div class="review-item">
+                                <div class="review-label">Severity</div>
+                                <div class="review-value" id="review-severity">-</div>
+                            </div>
+                            <div class="review-item review-full">
+                                <div class="review-label">Details</div>
+                                <div class="review-value" id="review-details">-</div>
+                            </div>
+                            <div class="review-item review-full">
+                                <div class="review-label">Evidence</div>
+                                <div class="review-value" id="review-evidence">-</div>
+                            </div>
+                            <div class="review-item">
+                                <div class="review-label">Victim</div>
+                                <div class="review-value" id="review-victim">-</div>
+                            </div>
+                            <div class="review-item">
+                                <div class="review-label">Contact</div>
+                                <div class="review-value" id="review-contact">-</div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="form-group terms-group">
+                        <label class="checkbox-label">
+                            <input type="checkbox" name="terms" id="terms" required aria-describedby="terms-error">
+                            <span>
+                                I confirm that the information provided is accurate to the best of my knowledge.
+                                <a href="#" class="link-inline" id="view-terms">View Terms of Service</a>
+                            </span>
+                        </label>
+                        <span class="error-text" id="terms-error" role="alert"></span>
+                    </div>
+
+                    <div class="form-group">
+                        <label class="checkbox-label">
+                            <input type="checkbox" name="privacy" id="privacy" required aria-describedby="privacy-error">
+                            <span>
+                                I have read and agree to the 
+                                <a href="#" class="link-inline" id="view-privacy">Privacy Policy</a>
+                            </span>
+                        </label>
+                        <span class="error-text" id="privacy-error" role="alert"></span>
+                    </div>
+
+                    <div class="form-navigation">
+                        <button type="button" class="btn-secondary btn-prev" data-prev="3" aria-label="Go back to contact information">
+                            <span aria-hidden="true">←</span>
+                            Back
+                        </button>
+                        <button type="submit" id="submit-btn" class="btn-primary btn-submit" aria-busy="false">
+                            <span class="btn-text">
+                                <span aria-hidden="true">🔐</span>
+                                Submit Encrypted Report
+                            </span>
+                            <span class="btn-loader hidden" aria-hidden="true"></span>
+                        </button>
+                    </div>
+
+                    <p class="submission-note">
+                        <span aria-hidden="true">ℹ️</span>
+                        By submitting, you attest that this information is accurate. False reports may be subject to review.
+                    </p>
+                </fieldset>
+            </form>
+        </section>
+
+        <!-- WhatsApp Contact Card -->
+        <section class="contact-card glass-card" aria-labelledby="contact-heading">
+            <div class="contact-content">
+                <div class="contact-icon" aria-hidden="true">💬</div>
+                <div class="contact-text">
+                    <h3 id="contact-heading">Need to Talk?</h3>
+                    <p>Reach out directly via WhatsApp for immediate support and guidance.</p>
+                    <a href="#" id="whatsapp-link" class="btn-whatsapp" target="_blank" rel="noopener noreferrer" aria-label="Contact us on WhatsApp">
+                        <span class="wa-icon" aria-hidden="true">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor">
+                                <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/>
+                            </svg>
+                        </span>
+                        <span>Chat on WhatsApp</span>
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <!-- Emergency Resources -->
+        <aside class="emergency-resources glass-card" id="emergency-resources" aria-label="Emergency Resources">
+            <div class="emergency-header">
+                <h3>
+                    <span aria-hidden="true">🚨</span>
+                    Immediate Assistance Required?
+                </h3>
+                <p>If there is imminent danger or a mental health crisis, contact emergency services immediately.</p>
+            </div>
+            
+            <div class="emergency-grid">
+                <div class="emergency-category">
+                    <h4>🆘 Emergency Services</h4>
+                    <ul class="resource-list">
+                        <li>
+                            <a href="tel:911" class="resource-link resource-emergency">
+                                <span class="resource-icon" aria-hidden="true">📞</span>
+                                <span class="resource-content">
+                                    <span class="resource-name">Emergency Services</span>
+                                    <span class="resource-detail">Call 911</span>
+                                </span>
+                            </a>
+                        </li>
+                    </ul>
+                </div>
+
+                <div class="emergency-category">
+                    <h4>💬 Crisis Support</h4>
+                    <ul class="resource-list">
+                        <li>
+                            <a href="sms:741741&body=HELLO" class="resource-link">
+                                <span class="resource-icon" aria-hidden="true">💬</span>
+                                <span class="resource-content">
+                                    <span class="resource-name">Crisis Text Line</span>
+                                    <span class="resource-detail">Text HOME to 741741</span>
+                                </span>
+                            </a>
+                        </li>
+                        <li>
+                            <a href="tel:988" class="resource-link">
+                                <span class="resource-icon" aria-hidden="true">📞</span>
+                                <span class="resource-content">
+                                    <span class="resource-name">988 Suicide & Crisis Lifeline</span>
+                                    <span class="resource-detail">Call or Text 988</span>
+                                </span>
+                            </a>
+                        </li>
+                    </ul>
+                </div>
+
+                <div class="emergency-category">
+                    <h4>👶 Youth Support</h4>
+                    <ul class="resource-list">
+                        <li>
+                            <a href="tel:18004224453" class="resource-link">
+                                <span class="resource-icon" aria-hidden="true">📞</span>
+                                <span class="resource-content">
+                                    <span class="resource-name">Childhelp National Hotline</span>
+                                    <span class="resource-detail">1-800-422-4453</span>
+                                </span>
+                            </a>
+                        </li>
+                        <li>
+                            <a href="tel:18006624357" class="resource-link">
+                                <span class="resource-icon" aria-hidden="true">📞</span>
+                                <span class="resource-content">
+                                    <span class="resource-name">National Youth Hotline</span>
+                                    <span class="resource-detail">1-800-662-HELP</span>
+                                </span>
+                            </a>
+                        </li>
+                    </ul>
+                </div>
+
+                <div class="emergency-category">
+                    <h4>🌍 International</h4>
+                    <ul class="resource-list">
+                        <li>
+                            <a href="https://findahelpline.com" target="_blank" rel="noopener noreferrer" class="resource-link">
+                                <span class="resource-icon" aria-hidden="true">🌐</span>
+                                <span class="resource-content">
+                                    <span class="resource-name">International Helplines</span>
+                                    <span class="resource-detail">findahelpline.com</span>
+                                </span>
+                            </a>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </aside>
+
+        <!-- FAQ Section -->
+        <section class="faq-section glass-card" aria-labelledby="faq-heading">
+            <h2 id="faq-heading">Frequently Asked Questions</h2>
+            <div class="faq-container" role="region" aria-label="FAQ Accordion">
+                <div class="faq-item">
+                    <button class="faq-question" aria-expanded="false" aria-controls="faq-1">
+                        <span>What happens after I submit a report?</span>
+                        <span class="faq-icon" aria-hidden="true">+</span>
+                    </button>
+                    <div class="faq-answer" id="faq-1" role="region" aria-hidden="true">
+                        <p>Your report is immediately encrypted and sent to our review team. Within 24 hours, a certified safety officer will review your submission and determine the appropriate action. If you provided contact information, you'll receive updates on the case status.</p>
+                    </div>
+                </div>
+
+                <div class="faq-item">
+                    <button class="faq-question" aria-expanded="false" aria-controls="faq-2">
+                        <span>Is my report completely confidential?</span>
+                        <span class="faq-icon" aria-hidden="true">+</span>
+                    </button>
+                    <div class="faq-answer" id="faq-2" role="region" aria-hidden="true">
+                        <p>Yes. All reports are encrypted end-to-end and only accessible to authorized safety officers. We never share your information with third parties, the accused, or any external organizations unless required by law for safety reasons.</p>
+                    </div>
+                </div>
+
+                <div class="faq-item">
+                    <button class="faq-question" aria-expanded="false" aria-controls="faq-3">
+                        <span>Can I submit a report anonymously?</span>
+                        <span class="faq-icon" aria-hidden="true">+</span>
+                    </button>
+                    <div class="faq-answer" id="faq-3" role="region" aria-hidden="true">
+                        <p>Yes, you can submit reports without providing any contact information. However, this means we cannot follow up with you or provide case updates. Anonymous reports are still reviewed and acted upon when possible.</p>
+                    </div>
+                </div>
+
+                <div class="faq-item">
+                    <button class="faq-question" aria-expanded="false" aria-controls="faq-4">
+                        <span>What evidence should I provide?</span>
+                        <span class="faq-icon" aria-hidden="true">+</span>
+                    </button>
+                    <div class="faq-answer" id="faq-4" role="region" aria-hidden="true">
+                        <p>Helpful evidence includes screenshots of messages, URLs to profiles or posts, timestamps, witness information, and any other documentation. Never share passwords or sensitive personal information. The more specific details you provide, the better we can assist.</p>
+                    </div>
+                </div>
+
+                <div class="faq-item">
+                    <button class="faq-question" aria-expanded="false" aria-controls="faq-5">
+                        <span>How long does the review process take?</span>
+                        <span class="faq-icon" aria-hidden="true">+</span>
+                    </button>
+                    <div class="faq-answer" id="faq-5" role="region" aria-hidden="true">
+                        <p>Initial review occurs within 24 hours. Complex cases may take 48-72 hours for thorough investigation. Critical severity reports are prioritized and reviewed within 4 hours. You'll receive updates if you provided contact information.</p>
+                    </div>
+                </div>
+
+                <div class="faq-item">
+                    <button class="faq-question" aria-expanded="false" aria-controls="faq-6">
+                        <span>Can I report on behalf of someone else?</span>
+                        <span class="faq-icon" aria-hidden="true">+</span>
+                    </button>
+                    <div class="faq-answer" id="faq-6" role="region" aria-hidden="true">
+                        <p>Yes, you can report incidents affecting others. Please provide the victim's information if known, and indicate in your report that you're reporting on their behalf. We may reach out to you for additional context if needed.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Testimonials Section -->
+        <section class="testimonials-section" aria-labelledby="testimonials-heading">
+            <h2 id="testimonials-heading" class="section-heading">Success Stories</h2>
+            <div class="testimonials-grid">
+                <div class="testimonial-card glass-card">
+                    <div class="testimonial-content">
+                        <p>"SafeReport helped me feel safe again. The team responded quickly and the bullying stopped within days."</p>
+                    </div>
+                    <div class="testimonial-author">
+                        <div class="author-avatar" aria-hidden="true">👤</div>
+                        <div class="author-info">
+                            <div class="author-name">Sarah M.</div>
+                            <div class="author-detail">Age 16, California</div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="testimonial-card glass-card">
+                    <div class="testimonial-content">
+                        <p>"As a parent, I was worried about my son. The anonymous reporting gave us peace of mind and real results."</p>
+                    </div>
+                    <div class="testimonial-author">
+                        <div class="author-avatar" aria-hidden="true">👤</div>
+                        <div class="author-info">
+                            <div class="author-name">Michael T.</div>
+                            <div class="author-detail">Parent, New York</div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="testimonial-card glass-card">
+                    <div class="testimonial-content">
+                        <p>"The encrypted system made me feel secure sharing details. Professional, fast, and effective support."</p>
+                    </div>
+                    <div class="testimonial-author">
+                        <div class="author-avatar" aria-hidden="true">👤</div>
+                        <div class="author-info">
+                            <div class="author-name">Alex K.</div>
+                            <div class="author-detail">Age 22, Texas</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Admin Login Modal -->
+    <div id="admin-modal" class="modal-overlay hidden" role="dialog" aria-modal="true" aria-labelledby="admin-login-title" aria-describedby="admin-login-desc">
+        <div class="modal-content glass-card">
+            <button class="modal-close" id="modal-close" aria-label="Close admin login dialog">
+                <span aria-hidden="true">&times;</span>
+            </button>
+            <div class="modal-header">
+                <div class="admin-icon" aria-hidden="true">🛡️</div>
+                <h2 id="admin-login-title">Administrator Portal</h2>
+                <p class="modal-subtitle" id="admin-login-desc">Authorized personnel only. All access attempts are logged and monitored.</p>
+            </div>
+            <form id="admin-login-form" novalidate aria-label="Administrator Login Form">
+                <div class="form-group">
+                    <label for="admin-user">Administrator ID</label>
+                    <input 
+                        type="text" 
+                        id="admin-user" 
+                        name="username" 
+                        required 
+                        autocomplete="username" 
+                        placeholder="Enter your admin ID"
+                        aria-describedby="admin-user-help"
+                        inputmode="text"
+                        autocapitalize="none"
+                        spellcheck="false"
+                    >
+                    <span id="admin-user-help" class="help-text">Your unique administrator identifier</span>
+                </div>
+                <div class="form-group">
+                    <label for="admin-pass">Access Key</label>
+                    <div class="password-wrapper">
+                        <input 
+                            type="password" 
+                            id="admin-pass" 
+                            name="password" 
+                            required 
+                            autocomplete="current-password" 
+                            placeholder="Enter secure password"
+                            aria-describedby="admin-pass-help"
+                        >
+                        <button type="button" class="password-toggle" id="toggle-password" aria-label="Toggle password visibility">
+                            <span class="eye-icon" aria-hidden="true">👁️</span>
+                        </button>
+                    </div>
+                    <span id="admin-pass-help" class="help-text">Case-sensitive secure access key</span>
+                </div>
+                <div class="form-group">
+                    <label class="checkbox-label">
+                        <input type="checkbox" name="remember" id="remember-admin">
+                        <span>Remember this device for 30 days</span>
+                    </label>
+                </div>
+                <div id="admin-status" class="status-message hidden" role="alert" aria-live="assertive"></div>
+                <button type="submit" class="btn-primary btn-admin" aria-busy="false">
+                    <span class="btn-text">
+                        <span aria-hidden="true">🔐</span>
+                        Authenticate Securely
+                    </span>
+                    <span class="btn-loader hidden" aria-hidden="true"></span>
+                </button>
+            </form>
+            <div class="modal-footer">
+                <p class="admin-footer-text">Forgot credentials?</p>
+                <a href="#" class="admin-footer-link" id="forgot-credentials">Contact IT Security Division</a>
+            </div>
+            <div class="security-notice">
+                <span aria-hidden="true">🔒</span>
+                <span>This portal is protected by multi-factor authentication and real-time monitoring</span>
+            </div>
+        </div>
+    </div>
+
+    <!-- Confirmation Modal -->
+    <div id="confirmation-modal" class="modal-overlay hidden" role="dialog" aria-modal="true" aria-labelledby="confirm-title">
+        <div class="modal-content glass-card modal-success">
+            <div class="success-animation" aria-hidden="true">
+                <svg class="checkmark" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 52 52">
+                    <circle class="checkmark-circle" cx="26" cy="26" r="25" fill="none"/>
+                    <path class="checkmark-check" fill="none" d="M14.1 27.2l7.1 7.2 16.7-16.8"/>
+                </svg>
+            </div>
+            <h2 id="confirm-title">Report Submitted Successfully!</h2>
+            <p class="confirm-message">Your encrypted report has been received and is now being processed by our safety team.</p>
+            <div class="case-info">
+                <div class="case-label">Case Reference Number</div>
+                <div class="case-number" id="case-number">SR-2026-XXXXX</div>
+            </div>
+            <p class="confirm-note">Please save this reference number for your records. You'll receive updates if you provided contact information.</p>
+            <div class="modal-actions">
+                <button type="button" class="btn-primary" id="close-confirmation">
+                    Close & Return Home
+                </button>
+                <button type="button" class="btn-secondary" id="print-confirmation">
+                    <span aria-hidden="true">🖨️</span>
+                    Print Confirmation
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Help Modal -->
+    <div id="help-modal" class="modal-overlay hidden" role="dialog" aria-modal="true" aria-labelledby="help-title">
+        <div class="modal-content glass-card modal-large">
+            <button class="modal-close" id="help-close" aria-label="Close help dialog">
+                <span aria-hidden="true">&times;</span>
+            </button>
+            <div class="modal-header">
+                <h2 id="help-title">Help & Documentation</h2>
+            </div>
+            <div class="help-content">
+                <div class="help-section">
+                    <h3>How to File a Report</h3>
+                    <ol class="help-steps">
+                        <li>Select the appropriate incident classification</li>
+                        <li>Provide detailed information about what happened</li>
+                        <li>Include any supporting evidence or documentation</li>
+                        <li>Add contact information (optional but recommended)</li>
+                        <li>Review your report and submit</li>
+                    </ol>
+                </div>
+                <div class="help-section">
+                    <h3>What Information to Include</h3>
+                    <ul class="help-list">
+                        <li><strong>Who:</strong> Usernames, profile names, or descriptions of involved parties</li>
+                        <li><strong>What:</strong> Specific messages, actions, or behaviors</li>
+                        <li><strong>When:</strong> Dates, times, and frequency of incidents</li>
+                        <li><strong>Where:</strong> Platform names and specific locations (groups, chats, etc.)</li>
+                        <li><strong>Evidence:</strong> Screenshots, URLs, message logs</li>
+                    </ul>
+                </div>
+                <div class="help-section">
+                    <h3>Privacy & Security</h3>
+                    <p>All reports are encrypted using AES-256 encryption. Your information is never shared with third parties. Anonymous submissions are fully supported.</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Toast Notification Container -->
+    <div id="toast-container" class="toast-container" aria-live="polite" aria-atomic="true"></div>
+
+    <!-- Footer -->
+    <footer class="site-footer" id="footer" role="contentinfo">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-section">
+                    <h3 class="footer-heading">SafeReport</h3>
+                    <p class="footer-description">Enterprise-grade cyberbullying incident management system trusted by organizations worldwide.</p>
+                    <div class="footer-badges">
+                        <span class="footer-badge">SOC 2 Type II</span>
+                        <span class="footer-badge">ISO 27001</span>
+                        <span class="footer-badge">GDPR</span>
+                    </div>
+                </div>
+
+                <div class="footer-section">
+                    <h3 class="footer-heading">Quick Links</h3>
+                    <nav class="footer-nav" aria-label="Footer Navigation">
+                        <ul class="footer-links">
+                            <li><a href="#" id="footer-help">Help Center</a></li>
+                            <li><a href="#">FAQ</a></li>
+                            <li><a href="#">Report Status</a></li>
+                            <li><a href="#">Contact Support</a></li>
+                        </ul>
+                    </nav>
+                </div>
+
+                <div class="footer-section">
+                    <h3 class="footer-heading">Legal</h3>
+                    <nav class="footer-nav" aria-label="Legal Navigation">
+                        <ul class="footer-links">
+                            <li><a href="#">Privacy Policy</a></li>
+                            <li><a href="#">Terms of Service</a></li>
+                            <li><a href="#">Cookie Policy</a></li>
+                            <li><a href="#">Accessibility Statement</a></li>
+                            <li><a href="#">Security Disclosure</a></li>
+                        </ul>
+                    </nav>
+                </div>
+
+                <div class="footer-section">
+                    <h3 class="footer-heading">Contact</h3>
+                    <ul class="footer-contact">
+                        <li>
+                            <span aria-hidden="true">📧</span>
+                            <a href="mailto:support@safereport.example.com">support@safereport.example.com</a>
+                        </li>
+                        <li>
+                            <span aria-hidden="true">📞</span>
+                            <a href="tel:18005551234">1-800-555-1234</a>
+                        </li>
+                        <li>
+                            <span aria-hidden="true">💬</span>
+                            <a href="#" id="footer-whatsapp">WhatsApp Support</a>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <p class="copyright">
+                    &copy; 2026 SafeReport Enterprise Systems. All rights reserved.
+                </p>
+                <div class="footer-meta">
+                    <span>Version 2.1.0</span>
+                    <span class="separator">|</span>
+                    <span>Last Updated: January 2026</span>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Scripts -->
+    <script src="config.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>

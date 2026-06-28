@@ -1,0 +1,388 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SafeReport Admin Dashboard</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="admin.css">
+    <meta name="robots" content="noindex, nofollow">
+</head>
+<body class="admin-body">
+    <!-- Admin Header -->
+    <header class="admin-header">
+        <div class="admin-container">
+            <div class="admin-header-content">
+                <div class="admin-logo">
+                    <span class="admin-logo-icon" aria-hidden="true">🛡️</span>
+                    <div>
+                        <h1>SafeReport Admin</h1>
+                        <p class="admin-subtitle">Incident Management Dashboard</p>
+                    </div>
+                </div>
+                <div class="admin-user-info">
+                    <div class="admin-avatar" aria-hidden="true">👤</div>
+                    <div class="admin-user-details">
+                        <div class="admin-username" id="admin-username">Administrator</div>
+                        <div class="admin-role">System Admin</div>
+                    </div>
+                    <button id="logout-btn" class="btn-logout" aria-label="Logout">
+                        <span aria-hidden="true">🚪</span>
+                        Logout
+                    </button>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Admin Navigation -->
+    <nav class="admin-nav" aria-label="Admin Navigation">
+        <div class="admin-container">
+            <div class="nav-tabs" role="tablist">
+                <button class="nav-tab active" data-tab="dashboard" role="tab" aria-selected="true" aria-controls="dashboard-panel">
+                    <span aria-hidden="true">📊</span>
+                    Dashboard
+                </button>
+                <button class="nav-tab" data-tab="reports" role="tab" aria-selected="false" aria-controls="reports-panel">
+                    <span aria-hidden="true">📋</span>
+                    Reports
+                    <span class="badge-count" id="reports-count">0</span>
+                </button>
+                <button class="nav-tab" data-tab="analytics" role="tab" aria-selected="false" aria-controls="analytics-panel">
+                    <span aria-hidden="true">📈</span>
+                    Analytics
+                </button>
+                <button class="nav-tab" data-tab="settings" role="tab" aria-selected="false" aria-controls="settings-panel">
+                    <span aria-hidden="true">⚙️</span>
+                    Settings
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Main Content -->
+    <main class="admin-main">
+        <div class="admin-container">
+            <!-- Dashboard Panel -->
+            <section id="dashboard-panel" class="tab-panel active" role="tabpanel" aria-labelledby="dashboard-tab">
+                <div class="dashboard-header">
+                    <h2>Dashboard Overview</h2>
+                    <div class="dashboard-actions">
+                        <button id="refresh-btn" class="btn-secondary">
+                            <span aria-hidden="true">🔄</span>
+                            Refresh
+                        </button>
+                        <button id="export-btn" class="btn-secondary">
+                            <span aria-hidden="true">📥</span>
+                            Export CSV
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Stats Cards -->
+                <div class="stats-grid">
+                    <div class="stat-card">
+                        <div class="stat-icon stat-total" aria-hidden="true">📊</div>
+                        <div class="stat-info">
+                            <div class="stat-value" id="stat-total">0</div>
+                            <div class="stat-label">Total Reports</div>
+                        </div>
+                    </div>
+                    <div class="stat-card">
+                        <div class="stat-icon stat-pending" aria-hidden="true">⏳</div>
+                        <div class="stat-info">
+                            <div class="stat-value" id="stat-pending">0</div>
+                            <div class="stat-label">Pending Review</div>
+                        </div>
+                    </div>
+                    <div class="stat-card">
+                        <div class="stat-icon stat-resolved" aria-hidden="true">✅</div>
+                        <div class="stat-info">
+                            <div class="stat-value" id="stat-resolved">0</div>
+                            <div class="stat-label">Resolved</div>
+                        </div>
+                    </div>
+                    <div class="stat-card">
+                        <div class="stat-icon stat-critical" aria-hidden="true">🚨</div>
+                        <div class="stat-info">
+                            <div class="stat-value" id="stat-critical">0</div>
+                            <div class="stat-label">Critical Cases</div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Recent Activity -->
+                <div class="dashboard-section">
+                    <h3>Recent Activity</h3>
+                    <div class="activity-list" id="activity-list">
+                        <div class="loading-state">
+                            <div class="spinner"></div>
+                            <p>Loading activity...</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Quick Actions -->
+                <div class="dashboard-section">
+                    <h3>Quick Actions</h3>
+                    <div class="quick-actions">
+                        <button class="quick-action-btn" data-action="view-pending">
+                            <span class="action-icon" aria-hidden="true">👁️</span>
+                            <span class="action-text">View Pending Reports</span>
+                        </button>
+                        <button class="quick-action-btn" data-action="export-today">
+                            <span class="action-icon" aria-hidden="true">📄</span>
+                            <span class="action-text">Export Today's Reports</span>
+                        </button>
+                        <button class="quick-action-btn" data-action="critical-alerts">
+                            <span class="action-icon" aria-hidden="true">🔔</span>
+                            <span class="action-text">Critical Alerts</span>
+                        </button>
+                        <button class="quick-action-btn" data-action="system-status">
+                            <span class="action-icon" aria-hidden="true">💚</span>
+                            <span class="action-text">System Status</span>
+                        </button>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Reports Panel -->
+            <section id="reports-panel" class="tab-panel" role="tabpanel" aria-labelledby="reports-tab">
+                <div class="reports-header">
+                    <h2>Incident Reports</h2>
+                    <div class="reports-filters">
+                        <select id="filter-status" class="filter-select" aria-label="Filter by status">
+                            <option value="all">All Status</option>
+                            <option value="pending">Pending</option>
+                            <option value="in-progress">In Progress</option>
+                            <option value="resolved">Resolved</option>
+                            <option value="escalated">Escalated</option>
+                        </select>
+                        <select id="filter-severity" class="filter-select" aria-label="Filter by severity">
+                            <option value="all">All Severity</option>
+                            <option value="low">Low</option>
+                            <option value="medium">Medium</option>
+                            <option value="high">High</option>
+                            <option value="critical">Critical</option>
+                        </select>
+                        <input type="search" id="search-reports" class="search-input" placeholder="Search reports..." aria-label="Search reports">
+                    </div>
+                </div>
+
+                <div class="reports-table-container">
+                    <table class="reports-table" id="reports-table">
+                        <thead>
+                            <tr>
+                                <th>Case #</th>
+                                <th>Type</th>
+                                <th>Platform</th>
+                                <th>Severity</th>
+                                <th>Status</th>
+                                <th>Date</th>
+                                <th>Actions</th>
+                            </tr>
+                        </thead>
+                        <tbody id="reports-tbody">
+                            <tr>
+                                <td colspan="7" class="loading-state">
+                                    <div class="spinner"></div>
+                                    <p>Loading reports...</p>
+                                </td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+
+                <div class="pagination" id="pagination">
+                    <button class="pagination-btn" id="prev-page" disabled>Previous</button>
+                    <span class="pagination-info" id="pagination-info">Page 1 of 1</span>
+                    <button class="pagination-btn" id="next-page" disabled>Next</button>
+                </div>
+            </section>
+
+            <!-- Analytics Panel -->
+            <section id="analytics-panel" class="tab-panel" role="tabpanel" aria-labelledby="analytics-tab">
+                <h2>Analytics & Insights</h2>
+                
+                <div class="analytics-grid">
+                    <div class="analytics-card">
+                        <h3>Reports by Type</h3>
+                        <div class="chart-container" id="chart-type">
+                            <div class="loading-state">
+                                <div class="spinner"></div>
+                                <p>Loading chart...</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="analytics-card">
+                        <h3>Reports by Platform</h3>
+                        <div class="chart-container" id="chart-platform">
+                            <div class="loading-state">
+                                <div class="spinner"></div>
+                                <p>Loading chart...</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="analytics-card">
+                        <h3>Severity Distribution</h3>
+                        <div class="chart-container" id="chart-severity">
+                            <div class="loading-state">
+                                <div class="spinner"></div>
+                                <p>Loading chart...</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="analytics-card">
+                        <h3>Reports Over Time</h3>
+                        <div class="chart-container" id="chart-timeline">
+                            <div class="loading-state">
+                                <div class="spinner"></div>
+                                <p>Loading chart...</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="analytics-summary">
+                    <h3>Key Metrics</h3>
+                    <div class="metrics-grid">
+                        <div class="metric-item">
+                            <div class="metric-label">Average Response Time</div>
+                            <div class="metric-value" id="metric-response-time">-</div>
+                        </div>
+                        <div class="metric-item">
+                            <div class="metric-label">Resolution Rate</div>
+                            <div class="metric-value" id="metric-resolution-rate">-</div>
+                        </div>
+                        <div class="metric-item">
+                            <div class="metric-label">Most Common Platform</div>
+                            <div class="metric-value" id="metric-top-platform">-</div>
+                        </div>
+                        <div class="metric-item">
+                            <div class="metric-label">Peak Reporting Day</div>
+                            <div class="metric-value" id="metric-peak-day">-</div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Settings Panel -->
+            <section id="settings-panel" class="tab-panel" role="tabpanel" aria-labelledby="settings-tab">
+                <h2>System Settings</h2>
+
+                <div class="settings-sections">
+                    <div class="settings-section">
+                        <h3>Notification Settings</h3>
+                        <div class="setting-item">
+                            <label class="setting-label">
+                                <input type="checkbox" id="setting-email-notifications" checked>
+                                <span>Email Notifications for New Reports</span>
+                            </label>
+                            <p class="setting-description">Receive email alerts when new reports are submitted</p>
+                        </div>
+                        <div class="setting-item">
+                            <label class="setting-label">
+                                <input type="checkbox" id="setting-telegram-notifications" checked>
+                                <span>Telegram Bot Notifications</span>
+                            </label>
+                            <p class="setting-description">Send instant notifications to Telegram</p>
+                        </div>
+                        <div class="setting-item">
+                            <label class="setting-label">
+                                <input type="checkbox" id="setting-critical-alerts" checked>
+                                <span>Critical Case Alerts</span>
+                            </label>
+                            <p class="setting-description">Immediate notifications for critical severity cases</p>
+                        </div>
+                    </div>
+
+                    <div class="settings-section">
+                        <h3>Security Settings</h3>
+                        <div class="setting-item">
+                            <label class="setting-label">
+                                <input type="checkbox" id="setting-rate-limiting" checked>
+                                <span>Enable Rate Limiting</span>
+                            </label>
+                            <p class="setting-description">Limit submissions to 5 per hour per IP address</p>
+                        </div>
+                        <div class="setting-item">
+                            <label class="setting-label">
+                                <input type="checkbox" id="setting-captcha" checked>
+                                <span>Require CAPTCHA</span>
+                            </label>
+                            <p class="setting-description">Prevent automated bot submissions</p>
+                        </div>
+                        <div class="setting-item">
+                            <label class="setting-label">
+                                Session Timeout (minutes)
+                                <input type="number" id="setting-session-timeout" value="30" min="5" max="120" class="setting-input">
+                            </label>
+                            <p class="setting-description">Auto-logout after inactivity</p>
+                        </div>
+                    </div>
+
+                    <div class="settings-section">
+                        <h3>Data Management</h3>
+                        <div class="setting-actions">
+                            <button class="btn-secondary" id="backup-database">
+                                <span aria-hidden="true">💾</span>
+                                Backup Database
+                            </button>
+                            <button class="btn-danger" id="clear-old-reports">
+                                <span aria-hidden="true">🗑️</span>
+                                Clear Reports Older Than 1 Year
+                            </button>
+                        </div>
+                    </div>
+
+                    <div class="settings-actions">
+                        <button class="btn-primary" id="save-settings">Save Settings</button>
+                        <button class="btn-secondary" id="reset-settings">Reset to Defaults</button>
+                    </div>
+                </div>
+            </section>
+        </div>
+    </main>
+
+    <!-- Report Detail Modal -->
+    <div id="report-modal" class="modal-overlay hidden" role="dialog" aria-modal="true" aria-labelledby="report-modal-title">
+        <div class="modal-content modal-large">
+            <button class="modal-close" id="report-modal-close" aria-label="Close report details">
+                <span aria-hidden="true">&times;</span>
+            </button>
+            <div class="modal-header">
+                <h2 id="report-modal-title">Report Details</h2>
+                <div class="report-case-number" id="modal-case-number">-</div>
+            </div>
+            <div class="modal-body" id="report-modal-body">
+                <div class="loading-state">
+                    <div class="spinner"></div>
+                    <p>Loading report details...</p>
+                </div>
+            </div>
+            <div class="modal-footer">
+                <div class="report-actions">
+                    <select id="report-status-update" class="filter-select" aria-label="Update report status">
+                        <option value="pending">Pending</option>
+                        <option value="in-progress">In Progress</option>
+                        <option value="resolved">Resolved</option>
+                        <option value="escalated">Escalated</option>
+                    </select>
+                    <button class="btn-primary" id="update-report-btn">Update Status</button>
+                    <button class="btn-secondary" id="add-note-btn">Add Note</button>
+                    <button class="btn-secondary" id="email-reporter-btn">Email Reporter</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Toast Container -->
+    <div id="admin-toast-container" class="toast-container" aria-live="polite" aria-atomic="true"></div>
+
+    <script src="config.js"></script>
+    <script src="admin.js"></script>
+</body>
+</html>
